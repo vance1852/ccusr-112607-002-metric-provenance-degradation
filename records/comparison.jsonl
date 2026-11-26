@@ -1,0 +1,4 @@
+{"at": 21, "kind": "firmware", "endpoint": "N1", "boot": 9, "schema": "delta", "effective": 10}
+{"at": 22, "kind": "metric", "endpoint": "N1", "boot": 8, "origin_seq": 102, "via": "x", "metric": "receipt", "from_at": 0, "to": 10, "calls": 150, "success": 122}
+{"at": 24, "kind": "metric", "endpoint": "N1", "boot": 9, "origin_seq": 1, "via": "x", "metric": "receipt", "from_at": 10, "to": 20, "calls": 25, "success": 23}
+{"at": 25, "kind": "evaluate", "site": "north", "start": 10, "end": 20}

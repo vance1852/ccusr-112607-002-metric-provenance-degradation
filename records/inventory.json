@@ -1,0 +1,32 @@
+{
+  "window_seconds": 10,
+  "min_calls": 15,
+  "failure_threshold": 0.25,
+  "active_series": 3,
+  "protected": [
+    "receipt",
+    "weigh"
+  ],
+  "endpoints": {
+    "N1": {
+      "site": "north",
+      "route": "receipt",
+      "schema": "cumulative"
+    },
+    "N2": {
+      "site": "north",
+      "route": "receipt",
+      "schema": "delta"
+    },
+    "S1": {
+      "site": "south",
+      "route": "receipt",
+      "schema": "cumulative"
+    }
+  },
+  "forwarders": [
+    "x",
+    "y"
+  ],
+  "late_until": 38
+}
